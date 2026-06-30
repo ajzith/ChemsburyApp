@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/card_bg"
+    android:layout_marginBottom="10dp">
+
+    <!-- Top row: email + badge -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/emailTxt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="user@chemsbury.in"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:textColor="#00FFAA"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="REPORT"
+            android:textColor="#415A77"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:background="@drawable/step_bg"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Values -->
+    <TextView
+        android:id="@+id/valuesTxt"
+        android:text="Parameters"
+        android:textColor="#415A77"
+        android:textSize="12sp"
+        android:lineSpacingMultiplier="1.6"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="#1E3A5F" android:layout_marginBottom="10dp"/>
+
+    <!-- Recommendation -->
+    <TextView
+        android:id="@+id/recommendationTxt"
+        android:text="Recommendation"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:lineSpacingMultiplier="1.4"
+        android:layout_marginBottom="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/deleteBtn"
+        android:text="DELETE REPORT"
+        android:backgroundTint="#2A0A0A"
+        android:textColor="#FF6B6B"
+        android:textStyle="bold"
+        android:textSize="11sp"
+        android:letterSpacing="0.1"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"/>
+
+</LinearLayout>

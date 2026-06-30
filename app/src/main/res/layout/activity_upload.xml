@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#080F1A"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0D1627"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="44dp"
+        android:paddingBottom="16dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:text="Upload Report"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:text="Take a clear photo of the parameter table"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#415A77"
+            android:textSize="12sp"
+            android:layout_marginTop="3dp"/>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="#00FFAA"
+        android:alpha="0.3"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- IMAGE PREVIEW BOX -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:padding="3dp"
+                android:layout_marginBottom="14dp">
+
+                <ImageView
+                    android:id="@+id/imagePreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="240dp"
+                    android:background="#0A1628"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="Report preview"/>
+
+            </LinearLayout>
+
+            <!-- TIPS CARD -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:padding="16dp"
+                android:orientation="vertical"
+                android:layout_marginBottom="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="CAPTURE TIPS"
+                    android:textColor="#00FFAA"
+                    android:textStyle="bold"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.15"
+                    android:layout_marginBottom="10dp"/>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="6dp">
+                    <View android:layout_width="4dp" android:layout_height="4dp"
+                        android:background="#00FFAA" android:layout_marginEnd="10dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Good lighting, no shadows on the table"
+                        android:textColor="#AAB7C4" android:textSize="13sp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="6dp">
+                    <View android:layout_width="4dp" android:layout_height="4dp"
+                        android:background="#00FFAA" android:layout_marginEnd="10dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Capture the full parameter + result columns"
+                        android:textColor="#AAB7C4" android:textSize="13sp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <View android:layout_width="4dp" android:layout_height="4dp"
+                        android:background="#00FFAA" android:layout_marginEnd="10dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Keep report flat — no folds or curves"
+                        android:textColor="#AAB7C4" android:textSize="13sp"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- SELECT button -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/card_bg"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="10dp">
+
+                <Button
+                    android:id="@+id/selectImageBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="📁   SELECT FROM GALLERY"
+                    android:background="@android:color/transparent"
+                    android:textColor="#00FFAA"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:letterSpacing="0.05"/>
+
+            </LinearLayout>
+
+            <!-- ANALYZE button -->
+            <Button
+                android:id="@+id/processBtn"
+                android:text="🔍   ANALYZE REPORT"
+                android:backgroundTint="#00FFAA"
+                android:textColor="#080F1A"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:letterSpacing="0.08"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"/>
+
+            <!-- Progress -->
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:visibility="gone"
+                android:layout_marginTop="24dp"
+                android:layout_gravity="center"
+                android:indeterminateTint="#00FFAA"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/progressTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Scanning report..."
+                android:textColor="#415A77"
+                android:gravity="center"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"
+                android:textSize="13sp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

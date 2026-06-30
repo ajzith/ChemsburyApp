@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chemsbury</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="water_result">Water Analysis Result</string>
+    <string name="generate">Generate Recommendation</string>
+    <string name="upload">Upload Water Report</string>
+</resources>

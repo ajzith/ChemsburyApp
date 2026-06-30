@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080F1A">
+
+    <!-- Top accent line -->
+    <View
+        android:id="@+id/topAccent"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:background="#00FFAA"
+        android:layout_alignParentTop="true"/>
+
+    <!-- Main content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="28dp">
+
+        <!-- Logo + Brand -->
+        <FrameLayout
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:layout_gravity="center">
+
+            <View
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:background="@drawable/logo_ring"/>
+
+            <ImageView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/logo"
+                android:layout_gravity="center"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CHEMSBURY"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.18"
+            android:layout_marginTop="18dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Water Filtration Design System"
+            android:textColor="#415A77"
+            android:textSize="13sp"
+            android:letterSpacing="0.05"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="56dp"/>
+
+        <!-- LOGIN button -->
+        <Button
+            android:id="@+id/loginBtn"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="LOGIN"
+            android:backgroundTint="#00FFAA"
+            android:textColor="#080F1A"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- REGISTER button — outline style -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            app:cardCornerRadius="6dp"
+            app:cardBackgroundColor="#080F1A"
+            app:cardElevation="0dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <Button
+                android:id="@+id/registerBtn"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="REGISTER"
+                android:background="@drawable/btn_outline"
+                android:textColor="#00FFAA"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:letterSpacing="0.1"/>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Tag -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="48dp">
+
+            <View
+                android:layout_width="20dp"
+                android:layout_height="1dp"
+                android:background="#1E3A5F"/>
+
+            <TextView
+                android:text="  AmritaBIT 9.0  ·  v1.0  "
+                android:textColor="#1E3A5F"
+                android:textSize="11sp"
+                android:letterSpacing="0.08"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <View
+                android:layout_width="20dp"
+                android:layout_height="1dp"
+                android:background="#1E3A5F"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

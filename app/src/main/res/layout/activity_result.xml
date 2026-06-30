@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080F1A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- HEADER CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:padding="20dp"
+            android:layout_marginBottom="12dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ANALYSIS RESULT"
+                    android:textColor="#00FFAA"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.2"
+                    android:layout_marginBottom="4dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Water Quality Report"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Review values and correct if needed"
+                    android:textColor="#415A77"
+                    android:textSize="12sp"
+                    android:layout_marginTop="3dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- PARAMETER STATUS TABLE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PARAMETER STATUS  —  IS 10500:2012"
+                android:textColor="#00FFAA"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- COLUMN HEADERS -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="8dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="3" android:text="Parameter"
+                    android:textColor="#1E3A5F" android:textSize="10sp" android:textStyle="bold"
+                    android:letterSpacing="0.1"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="Value"
+                    android:textColor="#1E3A5F" android:textSize="10sp" android:textStyle="bold"
+                    android:gravity="center" android:letterSpacing="0.1"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="Limit"
+                    android:textColor="#1E3A5F" android:textSize="10sp" android:textStyle="bold"
+                    android:gravity="center" android:letterSpacing="0.1"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="OK?"
+                    android:textColor="#1E3A5F" android:textSize="10sp" android:textStyle="bold"
+                    android:gravity="center" android:letterSpacing="0.1"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="#1E3A5F" android:layout_marginBottom="10dp"/>
+
+            <!-- TURBIDITY ROW -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="3" android:text="Turbidity (NTU)"
+                    android:textColor="#C8D8E8" android:textSize="13sp"/>
+                <TextView android:id="@+id/turbidityVal" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="2"
+                    android:text="—" android:textColor="#FFFFFF" android:textSize="13sp"
+                    android:textStyle="bold" android:gravity="center"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="≤ 1.0"
+                    android:textColor="#1E3A5F" android:textSize="12sp" android:gravity="center"/>
+                <TextView android:id="@+id/turbidityStatus" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="—" android:textSize="14sp" android:gravity="center"/>
+            </LinearLayout>
+
+            <!-- PH ROW -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="3" android:text="pH Level"
+                    android:textColor="#C8D8E8" android:textSize="13sp"/>
+                <TextView android:id="@+id/phVal" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="2"
+                    android:text="—" android:textColor="#FFFFFF" android:textSize="13sp"
+                    android:textStyle="bold" android:gravity="center"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="6.5–8.5"
+                    android:textColor="#1E3A5F" android:textSize="12sp" android:gravity="center"/>
+                <TextView android:id="@+id/phStatus" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="—" android:textSize="14sp" android:gravity="center"/>
+            </LinearLayout>
+
+            <!-- HARDNESS ROW -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="3" android:text="Hardness (mg/L)"
+                    android:textColor="#C8D8E8" android:textSize="13sp"/>
+                <TextView android:id="@+id/hardnessVal" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="2"
+                    android:text="—" android:textColor="#FFFFFF" android:textSize="13sp"
+                    android:textStyle="bold" android:gravity="center"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="≤ 200"
+                    android:textColor="#1E3A5F" android:textSize="12sp" android:gravity="center"/>
+                <TextView android:id="@+id/hardnessStatus" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="—" android:textSize="14sp" android:gravity="center"/>
+            </LinearLayout>
+
+            <!-- TDS ROW -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="3" android:text="TDS (ppm)"
+                    android:textColor="#C8D8E8" android:textSize="13sp"/>
+                <TextView android:id="@+id/tdsVal" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="2"
+                    android:text="—" android:textColor="#FFFFFF" android:textSize="13sp"
+                    android:textStyle="bold" android:gravity="center"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="≤ 500"
+                    android:textColor="#1E3A5F" android:textSize="12sp" android:gravity="center"/>
+                <TextView android:id="@+id/tdsStatus" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="—" android:textSize="14sp" android:gravity="center"/>
+            </LinearLayout>
+
+            <!-- IRON ROW -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="3" android:text="Iron (mg/L)"
+                    android:textColor="#C8D8E8" android:textSize="13sp"/>
+                <TextView android:id="@+id/ironVal" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="2"
+                    android:text="—" android:textColor="#FFFFFF" android:textSize="13sp"
+                    android:textStyle="bold" android:gravity="center"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="≤ 0.3"
+                    android:textColor="#1E3A5F" android:textSize="12sp" android:gravity="center"/>
+                <TextView android:id="@+id/ironStatus" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="—" android:textSize="14sp" android:gravity="center"/>
+            </LinearLayout>
+
+            <!-- CHLORIDE ROW -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="3" android:text="Chloride (mg/L)"
+                    android:textColor="#C8D8E8" android:textSize="13sp"/>
+                <TextView android:id="@+id/chlorideVal" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="2"
+                    android:text="—" android:textColor="#FFFFFF" android:textSize="13sp"
+                    android:textStyle="bold" android:gravity="center"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="≤ 250"
+                    android:textColor="#1E3A5F" android:textSize="12sp" android:gravity="center"/>
+                <TextView android:id="@+id/chlorideStatus" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="—" android:textSize="14sp" android:gravity="center"/>
+            </LinearLayout>
+
+            <!-- NITRATE ROW -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="3" android:text="Nitrate (mg/L)"
+                    android:textColor="#C8D8E8" android:textSize="13sp"/>
+                <TextView android:id="@+id/nitrateVal" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="2"
+                    android:text="—" android:textColor="#FFFFFF" android:textSize="13sp"
+                    android:textStyle="bold" android:gravity="center"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="2" android:text="≤ 45"
+                    android:textColor="#1E3A5F" android:textSize="12sp" android:gravity="center"/>
+                <TextView android:id="@+id/nitrateStatus" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="—" android:textSize="14sp" android:gravity="center"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- EDIT PARAMETERS CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EDIT / CORRECT PARAMETERS"
+                android:textColor="#00FFAA"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- TURBIDITY -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Turbidity (NTU)" android:textColor="#415A77"
+                android:textSize="11sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/turbidityInput" android:layout_width="match_parent"
+                android:layout_height="48dp" android:textColor="#FFFFFF"
+                android:textColorHint="#2A4A6A" android:background="@drawable/input_bg"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:layout_marginBottom="12dp" android:hint="e.g. 1.8"
+                android:autofillHints="none" android:inputType="numberDecimal"/>
+
+            <!-- PH -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="pH Level" android:textColor="#415A77"
+                android:textSize="11sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/phInput" android:layout_width="match_parent"
+                android:layout_height="48dp" android:textColor="#FFFFFF"
+                android:textColorHint="#2A4A6A" android:background="@drawable/input_bg"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:layout_marginBottom="12dp" android:hint="e.g. 7.0"
+                android:autofillHints="none" android:inputType="numberDecimal"/>
+
+            <!-- HARDNESS -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Hardness (mg/L)" android:textColor="#415A77"
+                android:textSize="11sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/hardnessInput" android:layout_width="match_parent"
+                android:layout_height="48dp" android:textColor="#FFFFFF"
+                android:textColorHint="#2A4A6A" android:background="@drawable/input_bg"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:layout_marginBottom="12dp" android:hint="e.g. 200"
+                android:autofillHints="none" android:inputType="numberDecimal"/>
+
+            <!-- TDS -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TDS (ppm)" android:textColor="#415A77"
+                android:textSize="11sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/tdsInput" android:layout_width="match_parent"
+                android:layout_height="48dp" android:textColor="#FFFFFF"
+                android:textColorHint="#2A4A6A" android:background="@drawable/input_bg"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:layout_marginBottom="12dp" android:hint="e.g. 500"
+                android:autofillHints="none" android:inputType="numberDecimal"/>
+
+            <!-- IRON -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Iron (mg/L)" android:textColor="#415A77"
+                android:textSize="11sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/ironInput" android:layout_width="match_parent"
+                android:layout_height="48dp" android:textColor="#FFFFFF"
+                android:textColorHint="#2A4A6A" android:background="@drawable/input_bg"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:layout_marginBottom="12dp" android:hint="e.g. 0.3"
+                android:autofillHints="none" android:inputType="numberDecimal"/>
+
+            <!-- CHLORIDE -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Chloride (mg/L)" android:textColor="#415A77"
+                android:textSize="11sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/chlorideInput" android:layout_width="match_parent"
+                android:layout_height="48dp" android:textColor="#FFFFFF"
+                android:textColorHint="#2A4A6A" android:background="@drawable/input_bg"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:layout_marginBottom="12dp" android:hint="e.g. 15.76"
+                android:autofillHints="none" android:inputType="numberDecimal"/>
+
+            <!-- NITRATE -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nitrate (mg/L)" android:textColor="#415A77"
+                android:textSize="11sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/nitrateInput" android:layout_width="match_parent"
+                android:layout_height="48dp" android:textColor="#FFFFFF"
+                android:textColorHint="#2A4A6A" android:background="@drawable/input_bg"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:autofillHints="none" android:hint="e.g. 1.17"
+                android:inputType="numberDecimal"/>
+
+        </LinearLayout>
+
+        <!-- GENERATE BUTTON -->
+        <Button
+            android:id="@+id/generateBtn"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="⚙   GENERATE RECOMMENDATION"
+            android:textStyle="bold"
+            android:textColor="#080F1A"
+            android:backgroundTint="#00FFAA"
+            android:textSize="14sp"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- RESULT CARD -->
+        <LinearLayout
+            android:id="@+id/resultCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FILTRATION RECOMMENDATION  &amp;  BOM"
+                android:textColor="#00FFAA"
+                android:textStyle="bold"
+                android:textSize="10sp"
+                android:letterSpacing="0.15"
+                android:layout_marginBottom="14dp"/>
+
+            <TextView
+                android:id="@+id/resultTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#C8D8E8"
+                android:textSize="13sp"
+                android:lineSpacingMultiplier="1.7"
+                android:fontFamily="monospace"/>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="#1E3A5F" android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/downloadPdfBtn"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="⬇   DOWNLOAD PDF REPORT"
+                android:backgroundTint="#0A1628"
+                android:textColor="#00FFAA"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:letterSpacing="0.1"/>
+
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="32dp"/>
+
+    </LinearLayout>
+</ScrollView>
