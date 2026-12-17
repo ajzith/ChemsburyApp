@@ -119,7 +119,7 @@ The source currently defines these application roles:
 
 A separate USER role is not defined in the current Android role constants. The backend must enforce role assignment and authorisation; hiding or showing an Android screen is not a security boundary.
 
-The local SQLite helper contains legacy user-registration and approval methods. Those methods are not equivalent to a server-side approval workflow and should be reconciled with the external API before production use.
+The local SQLite helper contains legacy user-registration and approval methods. Those methods are not equivalent to a server-side approval workflow and should be reconciled with the external API before production use. There is also a role-label mismatch to resolve: the current network role constant is SUPER_ADMIN, while the legacy SQLite bootstrap and queries use ADMIN.
 
 ## Water-analysis workflow
 
@@ -324,7 +324,7 @@ This repository has undergone a source-level review, but it should not be consid
 - Do not store or compare plaintext passwords. Password hashing belongs on the backend using a suitable password-hashing algorithm.
 - Disable cleartext HTTP traffic and require HTTPS with valid certificate configuration.
 - Remove the embedded development IP and externalise environment-specific API configuration.
-- Protect session tokens. Review the use of ordinary SharedPreferences and Android backup behaviour; do not back up authentication secrets.
+- Protect session tokens. Review the use of ordinary SharedPreferences and Android backup behaviour; do not back up authentication secrets. The current dashboard logout handlers navigate to the login screen without clearing SessionManager preferences, while LoginActivity auto-navigates when a session is present; implement and test an actual session-clearing logout before release.
 - Enforce authorisation and role checks on the server for every privileged operation.
 - Review logs and user-facing errors to ensure they do not expose tokens, personal information, or internal server details.
 - Review Git history for credentials before distributing or mirroring the repository. Deleting a secret from the latest version does not remove it from earlier commits. Rotate any credential that has ever been exposed.
@@ -338,6 +338,7 @@ Report samples and OCR logs can contain personal or commercially sensitive infor
 The following are recommended improvements, not claims about existing functionality:
 
 - Align remote and local data flows; implement authenticated report APIs and remove the split local/remote administration model.
+- Fix logout so it revokes/clears the session and verify that relaunching the app does not silently restore a logged-in state.
 - Define and document the intended Admin, Engineer, and User role model consistently across client and backend.
 - Implement server-side engineer approval and administrative report management.
 - Replace hardcoded endpoint configuration with build variants or secure deployment configuration.
